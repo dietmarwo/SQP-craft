@@ -8,6 +8,7 @@ the job worker share it). Dates are those of the commits that set each version.
 
 ### Changed
 
+- The optimization-jobs pin moves from `ded566f` to `f671922` (the head of optimization-jobs #53) in `Cargo.toml`, `Cargo.lock` and `docs/job-api/models.md`. The job crates become 0.6.0: on MCP 2026-07-28 `optimization-mcp` serves three skills, output schemas for three tools and `view_result`, its sixteenth tool, and has an experimental file upload that is off by default. The guide behind `get_guide` names the releases of 11 and 14 December 2026. The lockfile gains `base64`, `hmac` and `subtle`; no other package changes. The worker SDK, the job envelope, the worker protocol and the result contract are unchanged.
 - The optimization-jobs pin moves from `2bfa8e4` to `ded566f` (optimization-jobs main after #50) in `Cargo.toml` and `Cargo.lock`; only the optimization-jobs entries change. Between the two revisions only the guide behind `get_guide` changed: it names fcmaes-core 0.5, lp-ip-craft 0.33 and sqp-craft 0.21. The job crates are still 0.5.0, and the envelope, worker protocol and result contract are unchanged. `ai-context.md` and `docs/job-api/models.md` name the new revision.
 - The structured-tutorials workflow installs lp-ip-craft 0.33.0 (was 0.29.0)
   for the DC model of X2. X2's recorded summaries take the new label of that

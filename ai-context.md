@@ -13,7 +13,7 @@ failed job, plus the tutorial's `--bin-dir` (#19). #20 moved the pin to
 `6a42472` and the release preparation to `423cd87`, which add worker-declared
 artifacts and paged artifact reads (`get_artifact` with `offset` and `limit`
 also pages through the `results` journal of a running job); the pin is now
-`ded566f` (optimization-jobs main after #50; the guide behind `get_guide` names the releases of 27 November 2026, and the other shared files equal those of the 0.5.0 release merge `2bfa8e4`: command jobs may declare a JSON-lines progress file, read with `jobs progress` while they run; job and worker protocols are as in 0.4.0); 0.4.0 adds
+`f671922` (the head of optimization-jobs #53, after the 0.6.0 release: on MCP 2026-07-28 `optimization-mcp` serves three skills, output schemas for three tools and the `view_result` viewer, and has an experimental file upload that is off by default; the guide behind `get_guide` names the releases of 11 and 14 December 2026; the worker SDK, the job envelope, the worker protocol and the result contract are as in 0.5.0, where command jobs may declare a JSON-lines progress file, read with `jobs progress` while they run); 0.4.0 adds
 `node capabilities`, `jobs execution JOB_ID`, opt-in trusted local command
 jobs with verified binary file transfer, and explicitly placed jobs on SSH
 nodes, all through the CLI; `37b30e4` (tag `v0.3.0`)
@@ -629,8 +629,9 @@ the reason in `details.message`. The work counter is `evaluations`. See
 ### Agents over MCP
 
 Agents can drive the same jobs through `optimization-mcp`, the MCP server
-(stdio, one node) that the runner's build also makes: fifteen tools
-(describe, validate, submit, wait, result summaries, cancel, kill, repair)
+(stdio, one node) that the runner's build also makes: sixteen tools
+(describe, validate, submit, wait, result summaries, cancel, kill, repair,
+and a result viewer)
 over `optimization-run` and, with the MCP Tasks extension, a task per
 submitted job that completes with its result. The node's owner initializes
 it and registers the workers with the CLI first; then connect with absolute
