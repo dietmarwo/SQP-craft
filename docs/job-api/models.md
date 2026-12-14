@@ -17,7 +17,7 @@ sqp-job-worker = { git = "https://github.com/dietmarwo/SQP-craft" }
 sqp-craft = { git = "https://github.com/dietmarwo/SQP-craft" }
 # The revision SQP-craft's root Cargo.toml pins; another one would be a
 # second, incompatible copy of the crate.
-optimization-job-api = { git = "https://github.com/dietmarwo/optimization-jobs", rev = "ded566f6505efedbf3f2b55fac67e3ae79474616" }
+optimization-job-api = { git = "https://github.com/dietmarwo/optimization-jobs", rev = "f6719228f9f6e6f1784ddbdaf492651af97be9a3" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 ```
